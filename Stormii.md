@@ -1,64 +1,70 @@
 # Stormii Privacy Policy
 
-Miguel Martín built the Stormii app as a Free app. This SERVICE is provided by Miguel Martín at no cost and is intended for use as is.
+Effective as of 2026-12-30
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Miguel Martín built Stormii, a free app that says how far away lightning has struck. It is available for iPhone, Android and the web. This page explains what data the app uses, what it is used for and what you can decide.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+**In short**
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at Stormii unless otherwise defined in this Privacy Policy.
+*   There are no accounts, and the app does not ask for your name, email address or phone number.
+*   Your measurements and your history are saved on your device and are not sent to me.
+*   The iPhone and Android apps show Google ads, and may send usage and error data through Google Firebase. The web version has neither ads nor analytics.
 
-**Information Collection and Use**
+**Your measurements and history**
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+The seconds you count, the distances, the times and, if you allow the location, the place of each measurement are saved on your device and are not sent to me. You can delete them from the history in the app, or by uninstalling it.
 
-The app does use third-party services that may collect information used to identify you.
+**Location**
 
-Link to the privacy policy of third-party service providers used by the app
+Location is optional: the app works without it. If you allow it, it is used to draw on the map the ring where the lightning struck.
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
+*   **Map.** The map images of the area you are looking at are requested from [OpenFreeMap](https://openfreemap.org/privacy/). That service receives which area is requested and your IP address, as with any internet request.
+*   **Ads.** In the iPhone and Android apps, if you have allowed the location, Google's ads service may also use your approximate location to choose the ads.
 
-**Log Data**
+I do not receive your location. You can withdraw the permission at any time in the settings of your device or browser.
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+**Ads (iPhone and Android)**
 
-**Cookies**
+Ads are provided by Google AdMob. Google may collect your approximate location (also deduced from your IP address), device identifiers, the ads you see and how you interact with them and with the app, and performance and error data. It uses them to show and measure ads, for analytics and to prevent fraud. Depending on your choice and on where you are, ads may be personalized or not.
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+On iPhone, the app does not ask for permission to track you and does not access the advertising identifier (IDFA).
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+**Usage and errors (iPhone and Android)**
 
-**Service Providers**
+*   **Google Analytics for Firebase** tells me how the app is used: for example, that it was opened or that a measurement was completed, along with an identifier of the installation, the type of device and the approximate region. It does not include the distance, the time or the place of your measurements.
+*   **Firebase Crashlytics** sends a report when the app fails: what failed, the device model, the system version and an identifier of the installation.
 
-I may employ third-party companies and individuals due to the following reasons:
+**Your choices**
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+Where the law requires it, the app shows a form from Google before starting the ads, so that you can accept or reject these uses. Until you answer, neither ads nor analytics start, and usage and error data are only sent if you accept the storage of information on your device and the measurement of content performance. Where that form is not required, usage and error data are collected from the start.
 
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+If the form applies to you, you can change your decision whenever you want in the settings of the app, under "Privacy and ads".
 
-**Security**
+**Who processes the data**
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+I do not sell your data. The services mentioned process it under their own policies, which also say how long they keep it and how they transfer it to other countries:
 
-**Links to Other Sites**
+*   [Google Privacy Policy](https://policies.google.com/privacy)
+*   [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
+*   [Privacy and security in Firebase](https://firebase.google.com/support/privacy)
+*   [OpenFreeMap](https://openfreemap.org/privacy/)
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+**Links and blog**
 
-**Children’s Privacy**
+The app shows articles from the Stormii blog and has links to other sites, such as YouTube and the Google forms for suggestions and errors. When you open them, the policies of those sites apply.
 
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
+**Your rights**
 
-**Changes to This Privacy Policy**
+Depending on where you live, you may have the right to access, correct or delete your data, to object to its use, to withdraw your consent and to complain to your data protection authority. As there are no accounts, most of the data is only on your device. For anything else, write to me at the address below.
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
+**Children's privacy**
 
-This policy is effective as of 2022-10-14
+Stormii is not aimed at children under 13, and I do not knowingly collect personal data from them. If you believe that a child has provided personal data, write to me so that I can help to delete it.
 
-**Contact Us**
+**Changes to this policy**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at miguelmartin97@hotmail.com.
+If this policy changes, the new version will be published on this page with its date.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+**Contact**
+
+For any question about this policy, write to miguelmartin97@hotmail.com.
